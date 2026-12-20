@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-serif: 'Instrument Serif', Georgia, serif;
+    --brand-navy-950: #0e0a26;
+    --brand-navy-900: #140f38;
+    --brand-navy-800: #23165e;
+    --brand-green-400: #6dbf5d;
+    --brand-green-200: #b5e8ac;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.glass-pill {
+  background: rgba(20, 14, 56, 0.62);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.glass-card-dark {
+  background: rgba(22, 15, 62, 0.68);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.glass-tag {
+  background: rgba(20, 14, 56, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.hero-gradient-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(14, 10, 38, 0.94) 0%,
+      rgba(20, 14, 56, 0.84) 38%,
+      rgba(28, 20, 76, 0.52) 66%,
+      rgba(20, 14, 56, 0.36) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(14, 10, 38, 0.68) 0%,
+      rgba(14, 10, 38, 0.08) 35%,
+      rgba(14, 10, 38, 0.74) 100%
+    );
+}
+
+@media (max-width: 1023px) {
+  .hero-gradient-overlay {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(14, 10, 38, 0.86) 0%,
+        rgba(20, 14, 56, 0.7) 45%,
+        rgba(14, 10, 38, 0.94) 100%
+      );
+  }
+}
